@@ -22,5 +22,6 @@ Infraestrutura
 ---------
 Docker
 
-Objetivo Acadêmico:
+Objetivo Acadêmico
+---------
 Este projeto foi desenvolvido como parte de um estudo sobre desenvolvimento full stack e soluções acessíveis para o público empreendedor, proporcionando prática com ferramentas amplamente usadas no mercado.
